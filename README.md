@@ -1,7 +1,7 @@
 # Open Source Audit - Apache HTTP Server
 
 ## Student Details
-- Name: Priyanka
+- Name: Priyanka Yadav
 - Roll Number: 24BEY10039
 
 ## Chosen Software
